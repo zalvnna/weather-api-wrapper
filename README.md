@@ -29,3 +29,8 @@ Penyedia layanan API Wrapper cuaca berbasis Node.js dan Express.js yang terinteg
 ```bash
 git clone [https://github.com/zalvnna/weather-api-wrapper.git](https://github.com/zalvnna/weather-api-wrapper.git)
 cd weather-api-wrapper
+
+## Live Deployment
+- **Base URL:** `https://weather-api-wrapper-two.vercel.app`
+- **Health Check:** `https://weather-api-wrapper-two.vercel.app/health`
+- **Sample Weather Endpoint:** `https://weather-api-wrapper-two.vercel.app/weather/Jakarta`
